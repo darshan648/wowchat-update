@@ -1,0 +1,72 @@
+.cardContainer {
+  /* background: #f4f6f8; */
+  padding: 24px 16px 24px 16px;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.label {
+  background: #e3f2fd;
+  color: #1976d2;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.title {
+  margin: 16px 0;
+}
+
+.messageBox {
+  padding: 16px;
+  border-radius: 12px;
+  /* background: #fff;
+  box-shadow: 0px 1px 2px 0px rgba(145, 158, 171, 0.16); */
+}
+
+.messageText {
+  margin-bottom: 16px;
+  /* color: #1c252e; */
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.spacing {
+  padding: 16px 0;
+  height: 100px;
+}
+
+.imagesBox {
+  padding: 8px;
+  border-radius: 12px;
+  background: #f4f6f8;
+  width: 90px;
+  text-align: center;
+}
+
+.linkText {
+  /* color: #1c252e; */
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+}
+.linktitle {
+  /* color: #1c252e; */
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+  text-decoration: underline;
+}
+.linktitle:hover {
+  cursor: pointer;
+}
+
+.footer {
+  text-align: end;
+}
+
+.timestamp {
+  margin-top: 8px;
+  /* color: rgba(0, 0, 0, 0.6); */
+}

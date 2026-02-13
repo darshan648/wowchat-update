@@ -1,0 +1,13 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="microsoft" clip-path="url(#clip0_641_18983)">
+<path id="Vector" d="M29.75 26.25H56V1.75C56 0.784 55.216 0 54.25 0H29.75V26.25Z" fill="#4CAF50"/>
+<path id="Vector_2" d="M26.25 26.25V0H1.75C0.784 0 0 0.784 0 1.75V26.25H26.25Z" fill="#F44336"/>
+<path id="Vector_3" d="M26.25 29.75H0V54.25C0 55.216 0.784 56 1.75 56H26.25V29.75Z" fill="#2196F3"/>
+<path id="Vector_4" d="M29.75 29.75V56H54.25C55.216 56 56 55.216 56 54.25V29.75H29.75Z" fill="#FFC107"/>
+</g>
+<defs>
+<clipPath id="clip0_641_18983">
+<rect width="56" height="56" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,1 @@
+export { WhatsAppTimer } from './whatsapp-timer';

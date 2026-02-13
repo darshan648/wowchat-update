@@ -1,0 +1,403 @@
+/** **************************************
+* Fonts: app
+*************************************** */
+@import '@fontsource-variable/public-sans';
+
+@import '@fontsource/barlow/400.css';
+@import '@fontsource/barlow/500.css';
+@import '@fontsource/barlow/600.css';
+@import '@fontsource/barlow/700.css';
+@import '@fontsource/barlow/800.css';
+
+/** **************************************
+* Fonts: options
+*************************************** */
+@import '@fontsource-variable/dm-sans';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/nunito-sans';
+
+/** **************************************
+* Fonts: Arabic
+*************************************** */
+@import '@fontsource/tajawal/200.css';
+@import '@fontsource/tajawal/300.css';
+@import '@fontsource/tajawal/400.css';
+@import '@fontsource/tajawal/500.css';
+@import '@fontsource/tajawal/700.css';
+@import '@fontsource/tajawal/800.css';
+@import '@fontsource/tajawal/900.css';
+
+/** **************************************
+* Plugins
+*************************************** */
+/* scrollbar */
+@import './components/scrollbar/styles.css';
+@import './config.css';
+
+/** **************************************
+* Baseline
+*************************************** */
+html {
+  height: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+
+body,
+#root,
+#root__layout {
+  display: flex;
+  flex: 1 1 auto;
+  min-height: 100%;
+  flex-direction: column;
+}
+img {
+  max-width: 100%;
+  vertical-align: middle;
+}
+ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+  appearance: none;
+}
+input[type='number']::-webkit-outer-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+input[type='number']::-webkit-inner-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+[data-color-scheme='dark'] input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px var(--palette-grey-800) inset !important ;
+}
+
+.grecaptcha-badge {
+  left: auto !important;
+  z-index: 9999;
+}
+
+@media (max-width: 600px) {
+  .grecaptcha-badge {
+    transform: scale(0.85);
+    transform-origin: bottom right;
+    right: -165px !important;
+    /* bottom: 10px !important; */
+    z-index: 9999;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.MuiAvatar-root img {
+  background-color: var(--palette-common-white);
+}
+.image-small {
+  max-width: 150px;
+  height: auto;
+}
+
+.image-medium {
+  max-width: 300px;
+  height: auto;
+}
+
+.image-large {
+  max-width: 600px;
+  height: auto;
+}
+
+/** **************************************
+* Arabic Font Support
+*************************************** */
+/* Apply Tajawal font when Arabic language is selected */
+[dir='rtl'] *,
+[lang='ar'] *,
+html[lang='ar'] *,
+body[lang='ar'] *,
+.arabic-font *,
+html.arabic-font *,
+body.arabic-font * {
+  font-family:
+    'Tajawal',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'Roboto',
+    'Oxygen',
+    'Ubuntu',
+    'Cantarell',
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif !important;
+}
+
+/* Ensure MUI components also use Tajawal for Arabic */
+[dir='rtl'] .MuiTypography-root,
+[lang='ar'] .MuiTypography-root,
+html[lang='ar'] .MuiTypography-root,
+body[lang='ar'] .MuiTypography-root,
+.arabic-font .MuiTypography-root,
+html.arabic-font .MuiTypography-root,
+body.arabic-font .MuiTypography-root,
+[dir='rtl'] .MuiButton-root,
+[lang='ar'] .MuiButton-root,
+html[lang='ar'] .MuiButton-root,
+body[lang='ar'] .MuiButton-root,
+.arabic-font .MuiButton-root,
+html.arabic-font .MuiButton-root,
+body.arabic-font .MuiButton-root,
+[dir='rtl'] .MuiTextField-root,
+[lang='ar'] .MuiTextField-root,
+html[lang='ar'] .MuiTextField-root,
+body[lang='ar'] .MuiTextField-root,
+.arabic-font .MuiTextField-root,
+html.arabic-font .MuiTextField-root,
+body.arabic-font .MuiTextField-root,
+[dir='rtl'] .MuiInputBase-root,
+[lang='ar'] .MuiInputBase-root,
+html[lang='ar'] .MuiInputBase-root,
+body[lang='ar'] .MuiInputBase-root,
+.arabic-font .MuiInputBase-root,
+html.arabic-font .MuiInputBase-root,
+body.arabic-font .MuiInputBase-root,
+[dir='rtl'] .MuiMenuItem-root,
+[lang='ar'] .MuiMenuItem-root,
+html[lang='ar'] .MuiMenuItem-root,
+body[lang='ar'] .MuiMenuItem-root,
+.arabic-font .MuiMenuItem-root,
+html.arabic-font .MuiMenuItem-root,
+body.arabic-font .MuiMenuItem-root,
+[dir='rtl'] .MuiListItemText-root,
+[lang='ar'] .MuiListItemText-root,
+html[lang='ar'] .MuiListItemText-root,
+body[lang='ar'] .MuiListItemText-root,
+.arabic-font .MuiListItemText-root,
+html.arabic-font .MuiListItemText-root,
+body.arabic-font .MuiListItemText-root,
+[dir='rtl'] .MuiTab-root,
+[lang='ar'] .MuiTab-root,
+html[lang='ar'] .MuiTab-root,
+body[lang='ar'] .MuiTab-root,
+.arabic-font .MuiTab-root,
+html.arabic-font .MuiTab-root,
+body.arabic-font .MuiTab-root,
+[dir='rtl'] .MuiChip-root,
+[lang='ar'] .MuiChip-root,
+html[lang='ar'] .MuiChip-root,
+body[lang='ar'] .MuiChip-root,
+.arabic-font .MuiChip-root,
+html.arabic-font .MuiChip-root,
+body.arabic-font .MuiChip-root,
+[dir='rtl'] .MuiTableCell-root,
+[lang='ar'] .MuiTableCell-root,
+html[lang='ar'] .MuiTableCell-root,
+body[lang='ar'] .MuiTableCell-root,
+.arabic-font .MuiTableCell-root,
+html.arabic-font .MuiTableCell-root,
+body.arabic-font .MuiTableCell-root {
+  font-family:
+    'Tajawal',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'Roboto',
+    'Oxygen',
+    'Ubuntu',
+    'Cantarell',
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif !important;
+}
+
+/* Apply to all heading elements */
+[dir='rtl'] h1,
+[dir='rtl'] h2,
+[dir='rtl'] h3,
+[dir='rtl'] h4,
+[dir='rtl'] h5,
+[dir='rtl'] h6,
+[lang='ar'] h1,
+[lang='ar'] h2,
+[lang='ar'] h3,
+[lang='ar'] h4,
+[lang='ar'] h5,
+[lang='ar'] h6,
+html[lang='ar'] h1,
+html[lang='ar'] h2,
+html[lang='ar'] h3,
+html[lang='ar'] h4,
+html[lang='ar'] h5,
+html[lang='ar'] h6,
+body[lang='ar'] h1,
+body[lang='ar'] h2,
+body[lang='ar'] h3,
+body[lang='ar'] h4,
+body[lang='ar'] h5,
+body[lang='ar'] h6,
+.arabic-font h1,
+.arabic-font h2,
+.arabic-font h3,
+.arabic-font h4,
+.arabic-font h5,
+.arabic-font h6,
+html.arabic-font h1,
+html.arabic-font h2,
+html.arabic-font h3,
+html.arabic-font h4,
+html.arabic-font h5,
+html.arabic-font h6,
+body.arabic-font h1,
+body.arabic-font h2,
+body.arabic-font h3,
+body.arabic-font h4,
+body.arabic-font h5,
+body.arabic-font h6 {
+  font-family:
+    'Tajawal',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'Roboto',
+    'Oxygen',
+    'Ubuntu',
+    'Cantarell',
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif !important;
+}
+
+/* Apply to common text elements */
+[dir='rtl'] p,
+[dir='rtl'] span,
+[dir='rtl'] div,
+[dir='rtl'] label,
+[lang='ar'] p,
+[lang='ar'] span,
+[lang='ar'] div,
+[lang='ar'] label,
+html[lang='ar'] p,
+html[lang='ar'] span,
+html[lang='ar'] div,
+html[lang='ar'] label,
+body[lang='ar'] p,
+body[lang='ar'] span,
+body[lang='ar'] div,
+body[lang='ar'] label,
+.arabic-font p,
+.arabic-font span,
+.arabic-font div,
+.arabic-font label,
+html.arabic-font p,
+html.arabic-font span,
+html.arabic-font div,
+html.arabic-font label,
+body.arabic-font p,
+body.arabic-font span,
+body.arabic-font div,
+body.arabic-font label {
+  font-family:
+    'Tajawal',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'Roboto',
+    'Oxygen',
+    'Ubuntu',
+    'Cantarell',
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif !important;
+}
+
+/* Apply to form elements */
+[dir='rtl'] input,
+[dir='rtl'] textarea,
+[dir='rtl'] select,
+[lang='ar'] input,
+[lang='ar'] textarea,
+[lang='ar'] select,
+html[lang='ar'] input,
+html[lang='ar'] textarea,
+html[lang='ar'] select,
+body[lang='ar'] input,
+body[lang='ar'] textarea,
+body[lang='ar'] select,
+.arabic-font input,
+.arabic-font textarea,
+.arabic-font select,
+html.arabic-font input,
+html.arabic-font textarea,
+html.arabic-font select,
+body.arabic-font input,
+body.arabic-font textarea,
+body.arabic-font select {
+  font-family:
+    'Tajawal',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'Roboto',
+    'Oxygen',
+    'Ubuntu',
+    'Cantarell',
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif !important;
+}
+
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  box-shadow: 0 0 0px 1000px transparent inset !important;
+  -webkit-box-shadow: 0 0 0px 1000px transparent inset !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  -webkit-text-fill-color: inherit !important;
+  transition: background-color 5000s ease-in-out 0s !important;
+}
+
+input:-internal-autofill-selected {
+  appearance: menulist-button;
+  background-image: none !important;
+  background-color: transparent !important;
+  color: inherit !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.45);
+}

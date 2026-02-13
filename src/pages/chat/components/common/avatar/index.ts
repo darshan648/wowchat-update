@@ -1,0 +1,1 @@
+export { AssigneeAvatars } from './assignee-avatars';

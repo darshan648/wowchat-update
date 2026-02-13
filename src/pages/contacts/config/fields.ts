@@ -1,0 +1,163 @@
+import type { IFieldExtend } from 'src/components/details-page';
+
+export const SINGLE_FLD_LIST = {
+  assignUsers: [{ name: 'assignUsers', required: true }],
+  companyId_singleField: [{ name: 'companyId_singleField', required: true }],
+};
+
+export type ContactSection = {
+  key: string;
+  titleKey: string;
+  icon: string;
+  fields: IFieldExtend[];
+};
+
+export const CONTACT_SECTIONS: ContactSection[] = [
+  {
+    key: 'contact',
+    titleKey: 'CONTACT_INFORMATION',
+    icon: 'mdi:contact-mail',
+    fields: [
+      {
+        id: 'firstName',
+        name: 'firstName',
+        label: 'FIRST_NAME',
+        icon: 'icon-park-solid:edit-name',
+        type: 'text',
+        isRequired: false,
+        options: [],
+        isVisible: true,
+        isDisabled: false,
+        values: '',
+      },
+      {
+        id: 'lastName',
+        name: 'lastName',
+        label: 'LAST_NAME',
+        icon: 'icon-park-solid:edit-name',
+        type: 'text',
+        isRequired: true,
+        options: [],
+        isVisible: true,
+        isDisabled: false,
+        values: '',
+      },
+      {
+        id: 'email',
+        name: 'email',
+        label: 'EMAIL',
+        icon: 'fluent:mail-24-filled',
+        type: 'text',
+        isRequired: true,
+        options: [],
+        isVisible: true,
+        isDisabled: false,
+        values: '',
+      },
+      {
+        id: 'phone',
+        name: 'phone',
+        label: 'CONTACT_NUM',
+        icon: 'solar:phone-bold',
+        type: 'text',
+        isRequired: true,
+        options: [],
+        isVisible: true,
+        isDisabled: false,
+        values: '',
+      },
+    ],
+  },
+  {
+    key: 'address',
+    titleKey: 'ADDRESS_INFORMATION',
+    icon: 'mdi:map-marker',
+    fields: [
+      {
+        id: 'address',
+        name: 'address',
+        label: 'ADDRESS',
+        icon: 'mdi:map-marker',
+        type: 'text',
+        isRequired: false,
+        options: [],
+        isVisible: true,
+        isDisabled: false,
+        values: '',
+      },
+      {
+        id: 'city',
+        name: 'city',
+        label: 'CITY',
+        icon: 'mdi:city',
+        type: 'text',
+        isRequired: false,
+        options: [],
+        isVisible: true,
+        isDisabled: false,
+        values: '',
+      },
+      {
+        id: 'country',
+        name: 'country',
+        label: 'COUNTRY',
+        icon: 'mdi:earth',
+        type: 'text',
+        isRequired: false,
+        options: [],
+        isVisible: true,
+        isDisabled: false,
+        values: '',
+      },
+      {
+        id: 'nationalId',
+        name: 'nationalId',
+        label: 'NATIONAL_ID',
+        icon: 'mdi:card-account-details',
+        type: 'text',
+        isRequired: false,
+        options: [],
+        isVisible: true,
+        isDisabled: false,
+        values: '',
+      },
+    ],
+  },
+  {
+    key: 'assignment',
+    titleKey: 'ASSIGNMENT_DETAILS',
+    icon: 'mingcute:user-add-2-fill',
+    fields: [
+      {
+        id: 'assignUsers',
+        name: 'assignUsers',
+        label: 'ASSIGNED_TO',
+        icon: 'mingcute:user-add-2-fill',
+        type: 'multiAssignSelect',
+        isRequired: true,
+        options: [],
+        isVisible: true,
+        isDisabled: false,
+        values: [],
+      },
+      {
+        id: 'companyId_singleField',
+        name: 'companyId_singleField',
+        label: 'ACCOUNT_NAME',
+        icon: 'ic:outline-account-balance',
+        type: 'dynamicSelect',
+        isRequired: true,
+        options: [],
+        isVisible: true,
+        isDisabled: false,
+        values: '',
+      },
+    ],
+  },
+  {
+    key: 'custom',
+    titleKey: 'CUSTOM_FIELDS',
+    icon: 'mdi:account-details-outline',
+    fields: [],
+  },
+];

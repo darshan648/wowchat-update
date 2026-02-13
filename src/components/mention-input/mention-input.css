@@ -1,0 +1,171 @@
+/* Base MentionsInput */
+.custom-mentions {
+  font-size: 14px;
+  font-weight: normal;
+  position: relative;
+  max-height: 150px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.custom-mentions__mention {
+  display: inline-block;
+  white-space: normal;
+  background-color: rgba(255, 171, 0, 0.4);
+  padding: 1px 3px;
+  border-radius: 4px;
+  word-break: break-word;
+  vertical-align: bottom;
+}
+
+.custom-mentions.custom-mentions--multiLine {
+  min-height: 63px;
+  width: 100%;
+}
+
+.custom-mentions.custom-mentions--multiLine .custom-mentions__highlighter {
+  padding: 9px;
+  border: none !important;
+  box-sizing: border-box;
+  white-space: pre-wrap;
+  line-height: 1.5;
+  overflow-y: auto !important;
+  max-height: 150px;
+  word-wrap: break-word;
+}
+
+.custom-mentions.custom-mentions--multiLine .custom-mentions__input {
+  padding: 9px;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+  overflow-y: auto !important;
+  max-height: 150px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  transition: background-color 0.3s ease;
+  word-wrap: break-word;
+}
+
+/* Single-line input */
+.custom-mentions.custom-mentions--singleLine {
+  display: block;
+  width: 100%;
+}
+
+.custom-mentions.custom-mentions--singleLine .custom-mentions__highlighter {
+  padding: 1px;
+  border: 2px inset transparent;
+  box-sizing: border-box;
+}
+
+.custom-mentions.custom-mentions--singleLine .custom-mentions__input {
+  padding: 1px;
+  border: 2px inset;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+/* Suggestions list */
+.custom-mentions__suggestions {
+  position: absolute;
+  top: -200px !important;
+  margin-top: 0 !important;
+  left: 0;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  padding: 6px 0;
+  z-index: 9999;
+  box-sizing: border-box;
+}
+
+.custom-mentions__suggestions__list {
+  max-height: 200px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.custom-mentions__suggestions__item {
+  margin: 5px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  word-break: break-word;
+}
+
+.custom-mentions__suggestions__item--focused {
+  border-radius: 10px;
+}
+
+/* Custom suggestion rendering */
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.suggestion-item:hover {
+  border-radius: 10px;
+}
+
+.suggestion-item .avatar {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  border-radius: 50%;
+  color: #1a202c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.suggestion-item .name {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+.custom-mentions__input,
+.custom-mentions__highlighter {
+  scrollbar-color: transparent transparent; /* thumb + track invisible */
+}
+
+/* On hover, reveal the thumb */
+.custom-mentions__input:hover,
+.custom-mentions__highlighter:hover {
+  scrollbar-color: rgba(0, 0, 0, 0.3) transparent;
+}
+
+/* WebKit (Chrome/Edge/Safari) */
+.custom-mentions__input::-webkit-scrollbar,
+.custom-mentions__highlighter::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+/* thumb invisible by default */
+.custom-mentions__input::-webkit-scrollbar-thumb,
+.custom-mentions__highlighter::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 4px;
+  transition: background 0.3s ease-in-out;
+}
+
+/* thumb visible on hover */
+.custom-mentions__input:hover::-webkit-scrollbar-thumb,
+.custom-mentions__highlighter:hover::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.custom-mentions textarea::placeholder {
+  color: #999;
+}
+
+.custom-mentions.placeholder-red textarea::placeholder {
+  color: red !important;
+}
