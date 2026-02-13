@@ -1,3 +1,5 @@
+// src\pages\setting\components\role-management\RoleHierarchy.tsx
+
 import { Icon } from '@iconify/react';
 import React, { useState } from 'react';
 

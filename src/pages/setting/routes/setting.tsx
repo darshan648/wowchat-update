@@ -54,6 +54,7 @@ const LineTemplateEdit = lazyWithReload(
 const RoleManagementPage = lazyWithReload(
   () => import('src/pages/setting/components/role-management')
 );
+
 // const TemplateCreatePage = lazyWithReload(
 //   () => import('src/pages/setting/components/whatsapptemplate/templateCreate')
 // );

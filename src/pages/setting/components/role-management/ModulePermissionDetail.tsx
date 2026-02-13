@@ -1,3 +1,4 @@
+// src\pages\setting\components\role-management\ModulePermissionDetail.tsx
 
 import type { Control, UseFormWatch, UseFormSetValue } from 'react-hook-form';
 

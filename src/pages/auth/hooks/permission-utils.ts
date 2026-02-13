@@ -7,6 +7,7 @@ export function normalizeModuleKey(moduleName: string): string {
 
   if (key === 'labels') return 'label';
   if (key === 'account') return 'company';
+  if (key === 'roles') return 'role';
 
   return key;
 }

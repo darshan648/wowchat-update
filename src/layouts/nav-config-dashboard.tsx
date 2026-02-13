@@ -226,7 +226,6 @@ export const navData: NavSectionProps['data'] = [
             title: 'Role Management',
             path: paths.setting.roles,
             id: 'user',
-            icon: ICONS.user,
           },
         ],
       },

@@ -1,3 +1,5 @@
+// src\pages\setting\components\role-management\types.ts
+
 export interface Permission {
     view: boolean;
     create: boolean;
